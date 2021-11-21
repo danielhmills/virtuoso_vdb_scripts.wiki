@@ -1,4 +1,4 @@
-#CSV Reduce
+# CSV Reduce
 
 An extension of attach_from_csv() that automatically reduces multiple CSVs from a directory to a virtual SQL table.
 
