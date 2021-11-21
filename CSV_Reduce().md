@@ -1,5 +1,3 @@
-# CSV Reduce
-
 An extension of Virtuoso's [attach_from_csv()](http://docs.openlinksw.com/virtuoso/fn_attach_from_csv/) function, that automatically reduces multiple CSVs from a directory to a virtual SQL table.
 
 ### CSV_REDUCE(tb, dir, crit, delimiter, newline, esc, skip_rows, pkey_columns)
