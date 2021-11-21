@@ -20,6 +20,7 @@ skip_rows: Number of rows to skip before adding records
 
 pkey_columns: a vector of column numbers to create primary key (I.E, **vector(1)**, **vector(1,2,3)**)
 
-### Example
+### Examples
+#### CSV
 SELECT CSV_REDUCE('qa.data.demo','csv_reduce_demo','.csv',',','\n',null,1);
 >Attached 60 files to qa.data.mockaroo
