@@ -28,3 +28,7 @@ SELECT CSV_REDUCE('qa.data.demo','csv_reduce_demo','.csv',',','\n',null,1);
 #### TSV
 SELECT CSV_REDUCE('qa.data.demo','csv_reduce_demo','.tsv','tab','\n',null,1);
 >Attached 60 files to qa.data.mockaroo
+
+#### "|" Separated
+SELECT CSV_REDUCE('qa.data.demo','csv_reduce_demo','.csv','|','\n',null,1);
+>Attached 60 files to qa.data.mockaroo
